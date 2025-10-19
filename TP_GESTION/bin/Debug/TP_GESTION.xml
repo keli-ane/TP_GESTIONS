@@ -1,0 +1,66 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+TP_GESTION
+</name>
+</assembly>
+<members>
+<member name="T:TP_GESTION.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:TP_GESTION.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:TP_GESTION.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="P:TP_GESTION.My.Resources.Resources.IMG_20250804_WA0089">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TP_GESTION.My.Resources.Resources.IMG_20250804_WA0090">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TP_GESTION.My.Resources.Resources.IMG_20250804_WA00901">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TP_GESTION.My.Resources.Resources.WhatsApp_Image_2025_10_18_à_07_11_20_30e32e11">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TP_GESTION.My.Resources.Resources.WhatsApp_Image_2025_10_18_à_07_111">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TP_GESTION.My.Resources.Resources.WhatsApp_Image_2025_10_18_à_07_55_43_b076ea87">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TP_GESTION.My.Resources.Resources.WhatsApp_Image_2025_10_18_à_17_21_54_57ad3f93">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TP_GESTION.My.Resources.Resources.WhatsApp_Image_2025_10_18_à_17_21_54_aa03d440">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+</members>
+</doc>

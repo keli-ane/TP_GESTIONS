@@ -1,0 +1,12 @@
+c:\users\hp\documents\visual studio 2015\Projects\TP_GESTION\TP_GESTION\bin\Debug\TP_GESTION.exe.config
+c:\users\hp\documents\visual studio 2015\Projects\TP_GESTION\TP_GESTION\bin\Debug\TP_GESTION.exe
+c:\users\hp\documents\visual studio 2015\Projects\TP_GESTION\TP_GESTION\bin\Debug\TP_GESTION.pdb
+c:\users\hp\documents\visual studio 2015\Projects\TP_GESTION\TP_GESTION\bin\Debug\TP_GESTION.xml
+c:\users\hp\documents\visual studio 2015\Projects\TP_GESTION\TP_GESTION\obj\Debug\TP_GESTION.vbprojResolveAssemblyReference.cache
+c:\users\hp\documents\visual studio 2015\Projects\TP_GESTION\TP_GESTION\obj\Debug\TP_GESTION.Form1.resources
+c:\users\hp\documents\visual studio 2015\Projects\TP_GESTION\TP_GESTION\obj\Debug\TP_GESTION.Resources.resources
+c:\users\hp\documents\visual studio 2015\Projects\TP_GESTION\TP_GESTION\obj\Debug\TP_GESTION.vbproj.GenerateResource.Cache
+c:\users\hp\documents\visual studio 2015\Projects\TP_GESTION\TP_GESTION\obj\Debug\TP_GESTION.exe
+c:\users\hp\documents\visual studio 2015\Projects\TP_GESTION\TP_GESTION\obj\Debug\TP_GESTION.xml
+c:\users\hp\documents\visual studio 2015\Projects\TP_GESTION\TP_GESTION\obj\Debug\TP_GESTION.pdb
+c:\users\hp\documents\visual studio 2015\Projects\TP_GESTION\TP_GESTION\obj\Debug\TP_GESTION.Form2.resources
